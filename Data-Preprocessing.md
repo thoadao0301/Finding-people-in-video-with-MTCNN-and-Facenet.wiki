@@ -1,4 +1,16 @@
-For any using this code, please install the library using in this project.
+For any using this code, please install the library using in this project:
+
+```
+python: 3.7
+tensorflow : 2.5.0
+numpy: 1.19.5
+cv2: 4.5.2
+mtcnn: 0.1.0
+PIL: 8.2.0
+matplotlib: 3.4.2
+sklearn: 0.24.2
+scipy: 1.1.0
+```
 
 # Dataset structure
 
