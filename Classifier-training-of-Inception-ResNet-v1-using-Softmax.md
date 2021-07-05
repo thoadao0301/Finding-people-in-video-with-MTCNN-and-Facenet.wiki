@@ -35,50 +35,16 @@ Training is started by running `train_softmax.py`.
 
 ```
 python src/train_softmax.py \
---logs_base_dir ~/logs/facenet/ \
---models_base_dir ~/models/facenet/ \
---data_dir ~/datasets/casia/casia_maxpy_mtcnnalign_182_160/ \
+~/models/inception_resnet_v1.h5 \
+~/data/male_mtcnn_182 \
+--model_checkpoint_path /models/checkpoint \
+--model_logs_path ~/logs/facenet/ \
 --image_size 160 \
---model_def models.inception_resnet_v1 \
---lfw_dir ~/datasets/lfw/lfw_mtcnnalign_160/ \
---optimizer ADAM \
---learning_rate -1 \
---max_nrof_epochs 150 \
---keep_probability 0.8 \
---random_crop \
---random_flip \
---use_fixed_image_standardization \
---learning_rate_schedule_file data/learning_rate_schedule_classifier_casia.txt \
---weight_decay 5e-4 \
---embedding_size 512 \
---lfw_distance_metric 1 \
---lfw_use_flipped_images \
---lfw_subtract_mean \
---validation_set_split_ratio 0.05 \
---validate_every_n_epochs 5 \
---prelogits_norm_loss_factor 5e-4
+--learning_rate 0.0001 \
+--epochs 90 \
+--batch_size 128 \
 ```
-
-When training is started subdirectories for training session named after the data/time training was started on the format yyyymmdd-hhmm is created in the directories log_base_dir and models_base_dir. The parameter data_dir is used to point out the location of the training dataset. It should be noted that the union of several datasets can be used by separating the paths with a colon. Finally, the descriptor of the inference network is given by the model_def parameter. In the example above, models.inception_resnet_v1 points to the inception_resnet_v1 module in the package models. This module must define a function inference(images, ...), where images is a placeholder for the input images (dimensions <?,160,160,3> in the case of Inception-ResNet-v1) and returns a reference to the embeddings variable.
-
-If the parameter lfw_dir is set to point to a the base directory of the LFW dataset the model is evaluated on LFW once every 1000 batches. For information on how to evaluate an existing model on LFW, please refer to the Validate-on-LFW page. If no evaluation on LFW is desired during training it is fine to leave the lfw_dir parameter empty. However, please note that the LFW dataset that is used here should have been aligned in the same way as the training dataset.
-
-The training will continue until the max_nrof_epochs is reached or training is terminated from the learning rate schedule file (see below). In this example training stops after 90 epochs. With a Nvidia Pascal Titan X GPU, Tensorflow r1.7, CUDA 8.0 and CuDNN 6.0 and the inception-resnet-v1 model this takes roughly 10 hours.
-
-To improve the performance of the final model the learning rate is decreased by a factor 10 when the training starts to converge. This is done through a learning rate schedule defined in a text file pointed to by the parameter learning_rate_schedule_file while also setting the parameter learning_rate to a negative value. For simplicity the learning rate schedule used in this example data/learning_rate_schedule_classifier_casia.txt is also included in the repo. The schedule looks like this:
-
-```
-# Learning rate schedule
-# Maps an epoch number to a learning rate
-0:  0.05
-60: 0.005
-80: 0.0005
-91: -1
-```
-
-Here, the first column is the epoch number and the second column is the learning rate, meaning that when the epoch number is in the range 60...80 the learning rate is set to 0.005. For epoch 91 the learning rate is set to -1 and this will cause training to stop.
-
-The L2 weight decay is set to 5e-4 and the dropout keep probability is set to 0.8. In addition to this regularization an L1 norm loss is applied to the prelogits activations (--prelogits_norm_loss_factor 5e-4). This will make the activations a bit more sparse and improve the models ability to generalize a little bit.
+The above code is the example of training facenet using softmax with model inception_resnet_v1.h5 download from [here](https://drive.google.com/drive/folders/12aMYASGCKvDdkygSv1yQq8ns03AStDO_).
 
 # 3. Running TensorBoard (optional)
 
