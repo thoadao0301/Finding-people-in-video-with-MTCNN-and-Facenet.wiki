@@ -27,7 +27,7 @@ If you want to access the dataset, please send an email to Mr. Hoang for permiss
 In our project, we use the model mtcnn has been implemented using Keras for extracting face in images. You can find the model in [here](https://pypi.org/project/mtcnn/). We also provide a method for dividing datasets and creating more data for training from raw data. The detail of using data preprocessing in [here](https://github.com/thoadao0301/AI-Project/wiki/Data-Preprocessing)
 
 # Running training
-Currently, the best results are achieved by training the model using softmax loss. Details on how to train a model using softmax loss can be found on the page [Classifier training of Inception-ResNet-v1]().
+Currently, the best results are achieved by training the model using softmax loss. Details on how to train a model using softmax loss can be found on the page [Classifier training of Inception-ResNet-v1](https://github.com/thoadao0301/AI-Project/wiki/Classifier-training-of-Inception-ResNet-v1-using-Softmax). The implement [training using triplet loss](https://github.com/thoadao0301/AI-Project/wiki/Classifier-training-of-Inception-ResNet-v1-using-Triplet), we using the code which is implemented by [David Sandberg](https://github.com/davidsandberg). The project can be found in [here](https://github.com/davidsandberg/facenet).
 
 
 training
