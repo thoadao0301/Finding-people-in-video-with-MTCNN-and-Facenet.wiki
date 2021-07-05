@@ -57,4 +57,6 @@ This implement using ImageDataGenerator from [tensorflow.keras.preprocessing](ht
     horizontal_flip=True
 ```
 
-`python data_generator.py data_dir`
+`python data_generator.py ~/data/data_dir`
+
+The code implement will generate data from directory "data_dir", for each image in the directory, it will generate 5 images.
