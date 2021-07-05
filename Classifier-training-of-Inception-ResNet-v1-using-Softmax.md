@@ -58,7 +58,7 @@ python src/train_softmax.py \
 --epochs 90 \
 --batch_size 128 \
 ```
-The above code is the example of training facenet using softmax with model inception_resnet_v1.h5 download from [here](https://drive.google.com/drive/folders/12aMYASGCKvDdkygSv1yQq8ns03AStDO_).
+The above code is the example of training facenet using softmax with model inception_resnet_v1.h5 download from [here](https://drive.google.com/drive/folders/12aMYASGCKvDdkygSv1yQq8ns03AStDO_). For more information about the arguments, please type `python src/train_softmax.py -h`
 
 # 3. Running TensorBoard (optional)
 
