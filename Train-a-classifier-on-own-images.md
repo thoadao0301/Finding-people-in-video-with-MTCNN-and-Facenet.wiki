@@ -16,4 +16,20 @@ We provide 3 methods for training the classifier: KNN, SVM, LOGISTIC. the first 
 
 # Using classifier for finding people in the video
 
-`python output_function.py model_facenet_path model_weights_path model_classfier_path input_video output_loc --export_video --frame_skip --threshold --id`
+We provide 3 implement in output_function folder:
+
+Methods for finding and showing the results of the person in the image by drawing the bounding box of the person's face on the image. `find_person_in_image_softmax_model.py`
+
+
+Methods for finding and showing the results of the person in the video using model train with softmax. `find_person_in_video_softmax_model.py`
+
+`python find_person_in_video_softmax_model.py ~/model_path.h5 ~/model_weights_path.h5 ~/class_name.sav input_video output_loc --export_video True --id 86`
+
+The model_path and model_weights_path here is the model facenet training with softmax with format '.h5'. When classify image using model training softmax you will get a file name 'class_name.sav' and file 'class_name.txt' which contains all id of class. Use it for this method. The option export_video will export an mp4 video in the output folder with the face bounding box.
+
+Methods for finding and showing the results of the person in the video using model train with triplet loss. `find_person_in_video_triplet_model.py`
+
+`python output_function.py model_path model_classfier_path input_video output_loc --export_video --frame_skip --threshold --id 86`
+
+The model_path here is the folder path which is create by train model facenet with triplet loss. When training classifier mode, you will get a file name 'model_classifier_***.sav' and file 'class_name.txt' which contains all id of class. Use it for this method. The option export_video will export an mp4 video in the output folder with the face bounding box.
+
