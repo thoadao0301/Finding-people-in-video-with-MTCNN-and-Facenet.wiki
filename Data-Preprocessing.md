@@ -61,8 +61,6 @@ When using this code, you will create a dataset from the input at ratio "size". 
 This implement using ImageDataGenerator from [tensorflow.keras.preprocessing](https://www.tensorflow.org/api_docs/python/tf/keras/preprocessing/image/ImageDataGenerator) with default arguments:
 
 ```
-    featurewise_center=True,
-    featurewise_std_normalization=True,
     rotation_range=20,
     width_shift_range=0.2,
     height_shift_range=0.2,
