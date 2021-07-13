@@ -22,8 +22,7 @@ The data is provided by [Mr. Vinh Truong Hoang](https://sites.google.com/view/vi
 
 If you want to access the dataset, please send an email to Mr. Vinh for permission.
 
-# Pre-processing
-## Data Preprocessing
+# Data Preprocessing
 In our project, we use the model mtcnn has been implemented using Keras for extracting face in images. You can find the model in [here](https://pypi.org/project/mtcnn/). We also provide a method for dividing datasets and creating more data for training from raw data. The detail of using data preprocessing in [here](https://github.com/thoadao0301/AI-Project/wiki/Data-Preprocessing)
 
 # Running training
