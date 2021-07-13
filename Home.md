@@ -20,7 +20,7 @@ Model training with triplet loss: [Facenet-triplet](https://drive.google.com/ope
 # Training data
 The data is provided by [Mr. Vinh Truong Hoang](https://sites.google.com/view/vinhsiam)
 
-If you want to access the [dataset](https://drive.google.com/drive/u/0/folders/1goZpGfRHhEa1ezh8Z7D4AVV80TEK4ChW), please send an email to Mr. Vinh for permission.
+If you want to access the dataset, please send an email to Mr. Vinh for permission.
 
 # Pre-processing
 ## Data Preprocessing
