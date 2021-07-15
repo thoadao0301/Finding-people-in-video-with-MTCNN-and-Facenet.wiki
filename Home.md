@@ -13,7 +13,7 @@ sklearn: 0.24.2
 scipy: 1.1.0
 tf-slim: 1.1.0
 ```
-Install requirements pip install -r requirements.txt
+Install requirements `pip install -r requirements.txt`
 
 # Pre-trained models
 Model training with softmax: [FaceNet-softmax](https://drive.google.com/drive/folders/1pwQ3H4aJ8a6yyJHZkTwtjcL4wYWQb7bn)
