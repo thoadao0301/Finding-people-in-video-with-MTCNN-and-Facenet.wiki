@@ -12,6 +12,8 @@ sklearn: 0.24.2
 scipy: 1.1.0
 ```
 
+Install requirements `pip install -r requirements.txt`
+
 # Dataset structure
 
 It is assumed that the training dataset is arranged as below, i.e. where each class is a sub-directory containing the training examples belonging to that class.
