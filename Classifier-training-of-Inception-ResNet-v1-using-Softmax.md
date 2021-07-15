@@ -10,6 +10,7 @@ PIL: 8.2.0
 matplotlib: 3.4.2
 sklearn: 0.24.2
 scipy: 1.1.0
+tf-slim: 1.1.0
 ```
 
 This page describes how to train the Inception-Resnet-v1 model as a classifier, i.e. not using Triplet Loss as was described in the Facenet paper. As noted here, training as a classifier makes training significantly easier and faster.
