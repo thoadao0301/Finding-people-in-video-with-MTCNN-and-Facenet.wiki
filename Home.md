@@ -11,6 +11,7 @@ PIL: 8.2.0
 matplotlib: 3.4.2
 sklearn: 0.24.2
 scipy: 1.1.0
+tf-slim: 1.1.0
 ```
 
 # Pre-trained models
